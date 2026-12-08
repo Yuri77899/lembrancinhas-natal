@@ -283,22 +283,6 @@ export const RECEIVE_GROUPS: ReceiveGroup[] = [
 ];
 
 export const TESTIMONIALS: TestimonialSlide[] = [
-  {
-    src: 'img/depoimento-real-1.webp',
-    alt: 'Depoimento no WhatsApp de Fernanda Amorim elogiando a variedade e as opções de lembrancinhas de Natal',
-  },
-  {
-    src: 'img/depoimento-real-2.webp',
-    alt: 'Depoimento no WhatsApp de cliente elogiando os porta-bombons de Natal para as crianças',
-  },
-  {
-    src: 'img/depoimento-real-3.webp',
-    alt: 'Depoimento no Instagram de Bianca elogiando as tags natalinas e recomendando o kit',
-  },
-  {
-    src: 'img/depoimento-real-4.webp',
-    alt: 'Comentário no Instagram de lima_clara elogiando os cartões de Natal para acompanhar os presentes da família',
-  },
 ];
 
 export const COMPLETE_PLAN_ITEMS = [
