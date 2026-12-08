@@ -284,24 +284,20 @@ export const RECEIVE_GROUPS: ReceiveGroup[] = [
 
 export const TESTIMONIALS: TestimonialSlide[] = [
   {
-    src: 'img/depoimento-1.jpg',
-    alt: 'Print de conversa no WhatsApp: cliente recebe o material, envia o comprovante de pagamento e agradece',
+    src: 'img/depoimento-real-1.webp',
+    alt: 'Depoimento no WhatsApp de Fernanda Amorim elogiando a variedade e as opções de lembrancinhas de Natal',
   },
   {
-    src: 'img/depoimento-2.jpg',
-    alt: 'Print de conversa no WhatsApp: cliente diz que gostou demais, que é tudo com qualidade e que cada modelo é mais lindo do que o outro',
+    src: 'img/depoimento-real-2.webp',
+    alt: 'Depoimento no WhatsApp de cliente elogiando os porta-bombons de Natal para as crianças',
   },
   {
-    src: 'img/depoimento-3.jpg',
-    alt: 'Print de conversa no WhatsApp: cliente diz que gostou muito do arquivo, elogia e pergunta se há outros materiais',
+    src: 'img/depoimento-real-3.webp',
+    alt: 'Depoimento no Instagram de Bianca elogiando as tags natalinas e recomendando o kit',
   },
   {
-    src: 'img/depoimento-4.jpg',
-    alt: 'Print de conversa no WhatsApp: cliente diz que amou, que tem várias artes e agradece',
-  },
-  {
-    src: 'img/depoimento-5.jpg',
-    alt: 'Print de conversa no WhatsApp: cliente agradece o atendimento, elogia a qualidade e a organização do material e dá nota 10 de 10',
+    src: 'img/depoimento-real-4.webp',
+    alt: 'Comentário no Instagram de lima_clara elogiando os cartões de Natal para acompanhar os presentes da família',
   },
 ];
 

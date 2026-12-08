@@ -531,19 +531,22 @@ img{max-width:100%;display:block}
 .track:focus-visible{outline:3px solid var(--green);outline-offset:4px;border-radius:var(--r-lg)}
 
 .slide{
-  flex:0 0 clamp(206px,62vw,248px);
+  flex:0 0 clamp(250px,76vw,300px);
   scroll-snap-align:start;
-  aspect-ratio:9/16;
+  aspect-ratio:1/1;
   border-radius:var(--r-lg);
   overflow:hidden;
-  background:var(--cream);
+  background:#0b141a;
   border:1px solid var(--cream-line);
   box-shadow:var(--sh);
+  display:flex;
+  align-items:center;
+  justify-content:center;
   transition:transform .35s var(--ease),box-shadow .35s var(--ease);
 }
 .slide img{
   width:100%;height:100%;
-  object-fit:cover;
+  object-fit:contain;
   display:block;
   user-select:none;
   -webkit-user-drag:none;
@@ -1136,7 +1139,7 @@ img{max-width:100%;display:block}
   .bonus-previews{grid-template-columns:1fr 1fr;gap:10px}
   .bonus-preview img{height:210px}
   .gallery-grid{grid-template-columns:1fr 1fr;gap:16px}
-  .slide{flex-basis:236px}
+  .slide{flex-basis:280px}
   .track{margin-inline:0;padding-inline:0;scroll-padding-inline:0}
   .car-prev{left:-21px}
   .car-next{right:-21px}
