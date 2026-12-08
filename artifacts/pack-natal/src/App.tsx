@@ -108,12 +108,12 @@ export default function App() {
           <div className="mockup" id="mockup" data-reveal="">
             <img
               className="mockup__img"
-              src={`${BASE}hero-natal-300.webp`}
+              src={`${BASE}hero-natal-400.webp`}
               fetchPriority="high"
               decoding="async"
               width={941}
               height={1672}
-              alt="300 Modelos de Lembrancinhas de Natal prontas para imprimir: caixinhas de bombom de Papai Noel, rena, boneco de neve, árvore e presépio, cartões de Feliz Natal e embalagens natalinas. É só imprimir, recortar e montar"
+              alt="400 Modelos de Lembrancinhas de Natal prontas para imprimir: caixinhas de bombom de Papai Noel, rena, boneco de neve, árvore e presépio, cartões de Feliz Natal e embalagens natalinas. É só imprimir, recortar e montar"
             />
           </div>
 
@@ -196,7 +196,7 @@ export default function App() {
           <div className="wrap">
             <div className="final" data-reveal="">
               <h2 id="t-final">
-                🎄 300 Lembrancinhas de Natal Prontas para Imprimir
+                🎄 400 Lembrancinhas de Natal Prontas para Imprimir
               </h2>
               <p>
                 Economize tempo, tenha dezenas de opções para escolher e prepare suas

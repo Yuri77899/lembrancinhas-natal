@@ -109,10 +109,10 @@ export const MARQUEE_IMAGES: MarqueeImage[] = [
 export const RECEIVE_GROUPS: ReceiveGroup[] = [
   {
     emoji: '🎁',
-    title: '300 Modelos Exclusivos de Lembrancinhas de Natal',
+    title: '400 Modelos Exclusivos de Lembrancinhas de Natal',
     items: [
       { icon: 'file', text: 'Arquivos em PDF prontos para impressão' },
-      { icon: 'grid', text: '300 modelos variados e criativos' },
+      { icon: 'grid', text: '400 modelos variados e criativos' },
       { icon: 'star', text: 'Artes natalinas em alta qualidade' },
       { icon: 'printer', text: 'Fácil de imprimir em casa ou na gráfica' },
       { icon: 'scissors', text: 'Prontas para recortar, montar e presentear' },
@@ -207,7 +207,7 @@ export const TESTIMONIALS: TestimonialSlide[] = [
 ];
 
 export const COMPLETE_PLAN_ITEMS = [
-  '300 Modelos de Lembrancinhas de Natal',
+  '400 Modelos de Lembrancinhas de Natal',
   'Arquivos em PDF',
   'Impressão ilimitada',
   'Acesso imediato após o pagamento',
