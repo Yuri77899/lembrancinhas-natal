@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import { FaqSection } from '@/components/FaqSection';
-import { GallerySection } from '@/components/GallerySection';
 import { CrossIcon, ShieldCheckIcon } from '@/components/Icons';
 import { MarqueeSection } from '@/components/MarqueeSection';
 import { PlansSection } from '@/components/PlansSection';
+import { TestimonialsCarousel } from '@/components/TestimonialsCarousel';
 import { UpsellModal } from '@/components/UpsellModal';
 
 const BASE = import.meta.env.BASE_URL;
@@ -143,10 +143,8 @@ export default function App() {
           onOpenImage={(src, alt) => setLightbox({ src, alt })}
         />
 
-        {/* GALERIA DE MATERIAIS */}
-        <GallerySection
-          onOpenImage={(src, alt) => setLightbox({ src, alt })}
-        />
+        {/* DEPOIMENTOS */}
+        <TestimonialsCarousel />
 
         {/* CONTRIBUIÇÃO */}
         <PlansSection onOpenUpsell={() => setUpsellOpen(true)} />
