@@ -231,6 +231,59 @@ export function RowIcon({ id }: { id: RowIconId }) {
           <path d="M8.1 8.1 20 20M8.1 15.9 20 4" />
         </svg>
       );
+    case 'smile':
+      return (
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M8.5 14.5a4.2 4.2 0 0 0 7 0" />
+          <circle cx="9" cy="10" r=".9" fill="currentColor" stroke="none" />
+          <circle cx="15" cy="10" r=".9" fill="currentColor" stroke="none" />
+        </svg>
+      );
+    case 'pencil':
+      return (
+        <svg viewBox="0 0 24 24">
+          <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
+          <path d="m14 6 4 4" />
+        </svg>
+      );
+    case 'dots':
+      return (
+        <svg viewBox="0 0 24 24">
+          <circle cx="5" cy="18" r="2" />
+          <circle cx="10" cy="7" r="2" />
+          <circle cx="19" cy="14" r="2" />
+          <path d="m6.4 16.2 2.8-7.4M11.6 8.3l5.8 4.4" />
+        </svg>
+      );
+    case 'search':
+      return (
+        <svg viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-3.8-3.8" />
+        </svg>
+      );
+    case 'wordGrid':
+      return (
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="3" width="18" height="18" rx="2" />
+          <path d="M3 9h18M3 15h18M9 3v18M15 3v18" />
+        </svg>
+      );
+    case 'maze':
+      return (
+        <svg viewBox="0 0 24 24">
+          <path d="M4 4h16v16H4z" />
+          <path d="M4 10h8V4M16 4v10h-6v6M12 10h4" />
+        </svg>
+      );
+    case 'seal':
+      return (
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="10" r="6" />
+          <path d="m9 15.2-1 5.8 4-2 4 2-1-5.8" />
+        </svg>
+      );
   }
 }
 

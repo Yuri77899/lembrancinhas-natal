@@ -30,7 +30,14 @@ export type RowIconId =
   | 'tree'
   | 'usersAlt'
   | 'photo'
-  | 'scissorsAlt';
+  | 'scissorsAlt'
+  | 'smile'
+  | 'pencil'
+  | 'dots'
+  | 'search'
+  | 'wordGrid'
+  | 'maze'
+  | 'seal';
 
 export interface ReceiveItem {
   icon: RowIconId;
@@ -121,64 +128,66 @@ export const RECEIVE_GROUPS: ReceiveGroup[] = [
   },
   {
     emoji: '🎁',
-    title: 'BÔNUS 1 — Pack com 300 Frases e Mensagens Prontas de Natal',
+    title: 'BÔNUS 1 — 100 TAGS NATALINAS EXCLUSIVAS',
     items: [
-      { icon: 'quotes', text: '100 frases curtas de Natal' },
-      { icon: 'heart', text: '60 mensagens de carinho e gratidão' },
-      { icon: 'grad', text: '50 mensagens para alunos e professores' },
-      { icon: 'briefcase', text: '40 mensagens para colaboradores e clientes' },
-      { icon: 'cross', text: '30 mensagens cristãs de Natal' },
-      { icon: 'users', text: '20 mensagens para amigos e familiares' },
-      { icon: 'copy', text: 'É só copiar e usar' },
-    ],
-  },
-  {
-    emoji: '🎁',
-    title: 'BÔNUS 2 — Kit com 30 Artes Prontas para Divulgação do Natal',
-    items: [
-      { icon: 'instagram', text: '10 posts para Instagram e Facebook' },
-      { icon: 'stories', text: '8 Stories prontos' },
-      { icon: 'chat', text: '6 cards para WhatsApp' },
-      { icon: 'envelope', text: '4 convites digitais de Natal' },
-      { icon: 'megaphone', text: '2 avisos de confraternização' },
-      { icon: 'send', text: 'Artes prontas para publicar' },
-    ],
-  },
-  {
-    emoji: '🎁',
-    title: 'BÔNUS 3 — Kit com 30 Itens de Decoração Natalina para Imprimir',
-    items: [
-      { icon: 'poster', text: '8 cartazes decorativos' },
-      { icon: 'sign', text: '6 plaquinhas com frases natalinas' },
-      { icon: 'bunting', text: '6 bandeirolas de Natal' },
-      { icon: 'pin', text: '4 elementos para mural' },
-      { icon: 'frame', text: '3 mini painéis decorativos' },
-      { icon: 'banner', text: '2 faixas de Natal' },
-      { icon: 'garland', text: '1 varal decorativo' },
+      { icon: 'tag', text: '100 modelos de tags natalinas' },
+      { icon: 'heart', text: 'Tags com mensagens carinhosas' },
+      { icon: 'star', text: 'Tags divertidas e criativas' },
+      { icon: 'users', text: 'Tags para presentes de familiares e amigos' },
+      { icon: 'grad', text: 'Tags para presentes de professores e colegas' },
       { icon: 'download', text: 'Arquivos prontos para imprimir' },
     ],
   },
   {
     emoji: '🎁',
-    title: 'BÔNUS 4 — 150 Modelos de Tags Natalinas',
+    title: 'BÔNUS 2 — 50 CARTÕES DE NATAL PARA PRESENTEAR',
     items: [
-      { icon: 'tag', text: '150 modelos de tags de Natal' },
-      { icon: 'cross', text: 'Tags cristãs de Natal' },
-      { icon: 'tree', text: 'Tags natalinas para todas as ocasiões' },
+      { icon: 'envelope', text: '50 modelos de cartões natalinos' },
+      { icon: 'tree', text: 'Cartões clássicos de Natal' },
+      { icon: 'heart', text: 'Cartões com mensagens de carinho e gratidão' },
+      { icon: 'usersAlt', text: 'Cartões para amigos e familiares' },
+      { icon: 'grad', text: 'Cartões para alunos e professores' },
+      { icon: 'briefcase', text: 'Cartões para clientes e colaboradores' },
       { icon: 'download', text: 'Arquivos prontos para imprimir' },
     ],
   },
   {
     emoji: '🎁',
-    title: 'BÔNUS 5 — Kit com 30 Cartões de Natal Prontos para Imprimir',
+    title: 'BÔNUS 3 — 50 PORTA-BOMBONS NATALINOS',
     items: [
-      { icon: 'envelope', text: '8 cartões clássicos de Natal' },
-      { icon: 'cross', text: '6 cartões cristãos com versículo' },
-      { icon: 'grad', text: '5 cartões para alunos e professores' },
-      { icon: 'briefcase', text: '5 cartões para clientes e colaboradores' },
-      { icon: 'usersAlt', text: '4 cartões para amigos e familiares' },
-      { icon: 'photo', text: '2 cartões com espaço para foto' },
-      { icon: 'scissorsAlt', text: 'É só imprimir, dobrar e entregar' },
+      { icon: 'gift', text: '50 modelos de porta-bombons' },
+      { icon: 'star', text: 'Modelos com Papai Noel e renas' },
+      { icon: 'tree', text: 'Modelos com árvores e presentes' },
+      { icon: 'smile', text: 'Opções para crianças' },
+      { icon: 'users', text: 'Opções para familiares e amigos' },
+      { icon: 'scissors', text: 'Moldes com linhas de corte e dobra' },
+      { icon: 'download', text: 'Arquivos prontos para imprimir' },
+    ],
+  },
+  {
+    emoji: '🎁',
+    title: 'BÔNUS 4 — KIT NATALINO INFANTIL',
+    items: [
+      { icon: 'pencil', text: 'Desenhos natalinos para colorir' },
+      { icon: 'dots', text: 'Atividades de ligar pontos' },
+      { icon: 'search', text: 'Jogos de encontrar diferenças' },
+      { icon: 'wordGrid', text: 'Caça-palavras de Natal' },
+      { icon: 'maze', text: 'Labirintos natalinos' },
+      { icon: 'smile', text: 'Cartões infantis' },
+      { icon: 'printer', text: 'Atividades para imprimir' },
+    ],
+  },
+  {
+    emoji: '🎁',
+    title: 'BÔNUS 5 — KIT DE PAPELARIA NATALINA PREMIUM',
+    items: [
+      { icon: 'tag', text: 'Etiquetas para identificar presentes' },
+      { icon: 'star', text: 'Adesivos decorativos natalinos' },
+      { icon: 'envelope', text: 'Mini cartões' },
+      { icon: 'seal', text: 'Selos natalinos' },
+      { icon: 'heart', text: 'Bilhetinhos de agradecimento' },
+      { icon: 'gift', text: 'Elementos decorativos para embalagens' },
+      { icon: 'download', text: 'Arquivos prontos para imprimir' },
     ],
   },
 ];
@@ -214,11 +223,11 @@ export const COMPLETE_PLAN_ITEMS = [
 ];
 
 export const COMPLETE_PLAN_BONUSES = [
-  'Bônus 1: 300 Frases e Mensagens Prontas de Natal',
-  'Bônus 2: 30 Artes Prontas para Divulgação',
-  'Bônus 3: 30 Itens de Decoração Natalina',
-  'Bônus 4: 150 Modelos de Tags Natalinas',
-  'Bônus 5: 30 Cartões de Natal Prontos para Imprimir',
+  'Bônus 1: 100 Tags Natalinas Exclusivas',
+  'Bônus 2: 50 Cartões de Natal para Presentear',
+  'Bônus 3: 50 Porta-Bombons Natalinos',
+  'Bônus 4: Kit Natalino Infantil',
+  'Bônus 5: Kit de Papelaria Natalina Premium',
 ];
 
 export const BASIC_PLAN_ITEMS = [
