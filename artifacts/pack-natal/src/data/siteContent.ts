@@ -330,7 +330,7 @@ export const BASIC_PLAN_BONUSES = [
 export const CHECKOUT_URLS = {
   basic: 'https://pay.cakto.com.br/3epm9fu_1431011',
   complete: 'https://pay.cakto.com.br/e38g95j',
-  upsellDiscount: 'https://pay.cakto.com.br/e38g95j',
+  upsellDiscount: 'https://pay.cakto.com.br/w7jd9pq',
 };
 
 export const FAQ_ITEMS: FaqEntry[] = [
