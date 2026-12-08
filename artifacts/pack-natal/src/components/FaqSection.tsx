@@ -30,7 +30,7 @@ export function FaqSection() {
           </h2>
         </div>
 
-        <div className="faq">
+        <div className="faq" data-reveal="">
           {FAQ_ITEMS.map((item) => {
             const isOpen = openId === item.id;
             const el = answerRefs.current[item.id];
@@ -39,7 +39,6 @@ export function FaqSection() {
             return (
               <div
                 className={`faq-item${isOpen ? ' open' : ''}`}
-                data-reveal=""
                 key={item.id}
               >
                 <button
