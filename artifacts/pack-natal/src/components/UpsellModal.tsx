@@ -96,9 +96,9 @@ export function UpsellModal({ open, onClose }: UpsellModalProps) {
         </p>
 
         <p className="up__price">
-          <span className="up__from">R$10,99</span>
+          <span className="up__from">R$19,90</span>
           <span className="up__to">
-            <small>R$</small>5<span className="cents">,99</span>
+            <small>R$</small>14<span className="cents">,90</span>
           </span>
         </p>
 

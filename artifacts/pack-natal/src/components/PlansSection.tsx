@@ -32,7 +32,7 @@ export function PlansSection({ onOpenUpsell }: PlansSectionProps) {
           <article className="plan" data-reveal="">
             <h3 className="plan__name">Kit Básico</h3>
             <p className="plan__price">
-              <small>R$</small>2<span className="cents">,99</span>
+              <small>R$</small>10<span className="cents">,99</span>
             </p>
             <ul className="plan__list">
               {BASIC_PLAN_ITEMS.map((item) => (
@@ -69,10 +69,10 @@ export function PlansSection({ onOpenUpsell }: PlansSectionProps) {
               De <s>R$49,99</s> por apenas
             </p>
             <p className="plan__price">
-              <small>R$</small>10<span className="cents">,99</span>
+              <small>R$</small>19<span className="cents">,90</span>
             </p>
             <p className="plan__off">
-              <span>78% OFF</span>
+              <span>60% OFF</span>
             </p>
             <ul className="plan__list">
               {COMPLETE_PLAN_ITEMS.map((item) => (
