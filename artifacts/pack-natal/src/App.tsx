@@ -1,13 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { FaqSection } from '@/components/FaqSection';
-import {
-  InstagramLogoIcon,
-  ShieldCheckIcon,
-  VerifiedBadgeIcon,
-} from '@/components/Icons';
+import { ShieldCheckIcon } from '@/components/Icons';
 import { MarqueeSection } from '@/components/MarqueeSection';
 import { PlansSection } from '@/components/PlansSection';
-import { TestimonialsCarousel } from '@/components/TestimonialsCarousel';
 import { UpsellModal } from '@/components/UpsellModal';
 
 const BASE = import.meta.env.BASE_URL;
@@ -134,40 +129,6 @@ export default function App() {
       <main>
         {/* O QUE VOCÊ VAI RECEBER */}
         <MarqueeSection />
-
-        {/* DEPOIMENTOS */}
-        <TestimonialsCarousel />
-
-        {/* INSTAGRAM */}
-        <section className="section section--insta" aria-labelledby="t-insta">
-          <div className="wrap">
-            <div className="insta" data-reveal="">
-              <span className="insta__icon" aria-hidden="true">
-                <InstagramLogoIcon />
-              </span>
-
-              <h2 className="insta__title" id="t-insta">
-                📸 Siga a gente no Instagram
-              </h2>
-              <p className="insta__handle">
-                @emilymateriaisdigitais
-                <VerifiedBadgeIcon />
-              </p>
-
-              <a
-                className="btn btn--insta"
-                href="https://instagram.com/emilymateriaisdigitais"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span>SEGUIR NO INSTAGRAM</span>
-                <span className="arrow" aria-hidden="true">
-                  →
-                </span>
-              </a>
-            </div>
-          </div>
-        </section>
 
         {/* CONTRIBUIÇÃO */}
         <PlansSection onOpenUpsell={() => setUpsellOpen(true)} />

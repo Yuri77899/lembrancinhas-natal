@@ -95,7 +95,12 @@ export function PlansSection({ onOpenUpsell }: PlansSectionProps) {
                 </li>
               ))}
             </ul>
-            <a className="btn btn--grad" data-checkout="" href={completeHref}>
+            <a
+              className="btn btn--grad"
+              data-checkout=""
+              href={completeHref}
+              onClick={(e) => e.preventDefault()}
+            >
               <span>QUERO O COMPLETO</span>
               <span className="arrow" aria-hidden="true">
                 →

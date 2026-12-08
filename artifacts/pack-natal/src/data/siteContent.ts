@@ -116,77 +116,54 @@ export const MARQUEE_IMAGES: MarqueeImage[] = [
 export const RECEIVE_GROUPS: ReceiveGroup[] = [
   {
     emoji: '🎁',
-    title: '400 Modelos Exclusivos de Lembrancinhas de Natal',
+    title: '400 Lembrancinhas de Natal para Imprimir',
     items: [
+      { icon: 'grid', text: '400 modelos de lembrancinhas de Natal' },
+      { icon: 'star', text: '8 categorias organizadas' },
+      { icon: 'gift', text: '50 modelos por categoria' },
       { icon: 'file', text: 'Arquivos em PDF prontos para impressão' },
-      { icon: 'grid', text: '400 modelos variados e criativos' },
-      { icon: 'star', text: 'Artes natalinas em alta qualidade' },
       { icon: 'printer', text: 'Fácil de imprimir em casa ou na gráfica' },
       { icon: 'scissors', text: 'Prontas para recortar, montar e presentear' },
-      { icon: 'gift', text: 'Opções para diferentes tipos de doces e pequenos brindes' },
     ],
   },
   {
     emoji: '🎁',
-    title: 'BÔNUS 1 — 100 TAGS NATALINAS EXCLUSIVAS',
+    title: 'BÔNUS 1 — 100 Tags Natalinas',
     items: [
       { icon: 'tag', text: '100 modelos de tags natalinas' },
-      { icon: 'heart', text: 'Tags com mensagens carinhosas' },
-      { icon: 'star', text: 'Tags divertidas e criativas' },
-      { icon: 'users', text: 'Tags para presentes de familiares e amigos' },
-      { icon: 'grad', text: 'Tags para presentes de professores e colegas' },
       { icon: 'download', text: 'Arquivos prontos para imprimir' },
     ],
   },
   {
     emoji: '🎁',
-    title: 'BÔNUS 2 — 50 CARTÕES DE NATAL PARA PRESENTEAR',
+    title: 'BÔNUS 2 — 50 Cartões de Natal',
     items: [
-      { icon: 'envelope', text: '50 modelos de cartões natalinos' },
-      { icon: 'tree', text: 'Cartões clássicos de Natal' },
-      { icon: 'heart', text: 'Cartões com mensagens de carinho e gratidão' },
-      { icon: 'usersAlt', text: 'Cartões para amigos e familiares' },
-      { icon: 'grad', text: 'Cartões para alunos e professores' },
-      { icon: 'briefcase', text: 'Cartões para clientes e colaboradores' },
+      { icon: 'envelope', text: '50 modelos de cartões de Natal' },
       { icon: 'download', text: 'Arquivos prontos para imprimir' },
     ],
   },
   {
     emoji: '🎁',
-    title: 'BÔNUS 3 — 50 PORTA-BOMBONS NATALINOS',
+    title: 'BÔNUS 3 — 50 Porta-Bombons Natalinos',
     items: [
-      { icon: 'gift', text: '50 modelos de porta-bombons' },
-      { icon: 'star', text: 'Modelos com Papai Noel e renas' },
-      { icon: 'tree', text: 'Modelos com árvores e presentes' },
-      { icon: 'smile', text: 'Opções para crianças' },
-      { icon: 'users', text: 'Opções para familiares e amigos' },
-      { icon: 'scissors', text: 'Moldes com linhas de corte e dobra' },
+      { icon: 'gift', text: '50 modelos de porta-bombons natalinos' },
       { icon: 'download', text: 'Arquivos prontos para imprimir' },
     ],
   },
   {
     emoji: '🎁',
-    title: 'BÔNUS 4 — KIT NATALINO INFANTIL',
+    title: 'BÔNUS 4 — Kit Natalino Infantil',
     items: [
-      { icon: 'pencil', text: 'Desenhos natalinos para colorir' },
-      { icon: 'dots', text: 'Atividades de ligar pontos' },
-      { icon: 'search', text: 'Jogos de encontrar diferenças' },
-      { icon: 'wordGrid', text: 'Caça-palavras de Natal' },
-      { icon: 'maze', text: 'Labirintos natalinos' },
-      { icon: 'smile', text: 'Cartões infantis' },
-      { icon: 'printer', text: 'Atividades para imprimir' },
+      { icon: 'pencil', text: '39 páginas de atividades natalinas' },
+      { icon: 'file', text: '2 páginas de respostas' },
+      { icon: 'printer', text: 'Arquivos prontos para imprimir' },
     ],
   },
   {
     emoji: '🎁',
-    title: 'BÔNUS 5 — KIT DE PAPELARIA NATALINA PREMIUM',
+    title: 'BÔNUS 5 — Kit de Papelaria Natalina Premium',
     items: [
-      { icon: 'tag', text: 'Etiquetas para identificar presentes' },
-      { icon: 'star', text: 'Adesivos decorativos natalinos' },
-      { icon: 'envelope', text: 'Mini cartões' },
-      { icon: 'seal', text: 'Selos natalinos' },
-      { icon: 'heart', text: 'Bilhetinhos de agradecimento' },
-      { icon: 'gift', text: 'Elementos decorativos para embalagens' },
+      { icon: 'seal', text: '64 elementos de papelaria natalina' },
       { icon: 'download', text: 'Arquivos prontos para imprimir' },
     ],
   },
@@ -216,18 +193,18 @@ export const TESTIMONIALS: TestimonialSlide[] = [
 ];
 
 export const COMPLETE_PLAN_ITEMS = [
-  '400 Modelos de Lembrancinhas de Natal',
+  '400 Lembrancinhas de Natal (8 categorias com 50 modelos cada)',
   'Arquivos em PDF',
   'Impressão ilimitada',
   'Acesso imediato após o pagamento',
 ];
 
 export const COMPLETE_PLAN_BONUSES = [
-  'Bônus 1: 100 Tags Natalinas Exclusivas',
-  'Bônus 2: 50 Cartões de Natal para Presentear',
+  'Bônus 1: 100 Tags Natalinas',
+  'Bônus 2: 50 Cartões de Natal',
   'Bônus 3: 50 Porta-Bombons Natalinos',
-  'Bônus 4: Kit Natalino Infantil',
-  'Bônus 5: Kit de Papelaria Natalina Premium',
+  'Bônus 4: Kit Natalino Infantil (39 páginas de atividades + 2 de respostas)',
+  'Bônus 5: Kit de Papelaria Natalina Premium (64 elementos)',
 ];
 
 export const BASIC_PLAN_ITEMS = [
@@ -238,13 +215,13 @@ export const BASIC_PLAN_ITEMS = [
 ];
 
 export const BASIC_PLAN_BONUSES = [
-  'Bônus 1: 100 Tags Natalinas Exclusivas',
+  'Bônus 1: 100 Tags Natalinas',
 ];
 
 export const CHECKOUT_URLS = {
-  basic: 'https://checkout.lowify.com.br/checkout.php?product_id=fDf91d',
-  complete: 'https://checkout.lowify.com.br/go.php?offer=8ceea0fa',
-  upsellDiscount: 'https://checkout.lowify.com.br/go.php?offer=932bb66d',
+  basic: '#checkout-em-breve',
+  complete: '#checkout-em-breve',
+  upsellDiscount: '#checkout-em-breve',
 };
 
 export const FAQ_ITEMS: FaqEntry[] = [

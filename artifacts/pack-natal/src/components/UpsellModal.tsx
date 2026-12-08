@@ -124,10 +124,16 @@ export function UpsellModal({ open, onClose }: UpsellModalProps) {
           className="btn btn--grad up__yes"
           data-checkout=""
           href={discountHref}
+          onClick={(e) => e.preventDefault()}
         >
           QUERO O DESCONTO
         </a>
-        <a className="up__no" data-checkout="" href={basicHref}>
+        <a
+          className="up__no"
+          data-checkout=""
+          href={basicHref}
+          onClick={(e) => e.preventDefault()}
+        >
           NÃO QUERO O DESCONTO
         </a>
       </div>
