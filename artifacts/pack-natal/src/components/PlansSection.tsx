@@ -1,11 +1,12 @@
 import {
+  BASIC_PLAN_BONUSES,
   BASIC_PLAN_ITEMS,
   CHECKOUT_URLS,
   COMPLETE_PLAN_BONUSES,
   COMPLETE_PLAN_ITEMS,
   withCurrentParams,
 } from '@/data/siteContent';
-import { CheckIcon, CrossIcon } from './Icons';
+import { CheckIcon } from './Icons';
 
 interface PlansSectionProps {
   onOpenUpsell: () => void;
@@ -41,10 +42,14 @@ export function PlansSection({ onOpenUpsell }: PlansSectionProps) {
                   <span>{item}</span>
                 </li>
               ))}
-              <li className="no">
-                <CrossIcon />
-                <span>Sem bônus</span>
-              </li>
+              {BASIC_PLAN_BONUSES.map((bonus) => (
+                <li className="bonus" key={bonus}>
+                  <span className="mk" aria-hidden="true">
+                    🎁
+                  </span>
+                  <span>{bonus}</span>
+                </li>
+              ))}
             </ul>
             <a
               className="btn btn--outline"

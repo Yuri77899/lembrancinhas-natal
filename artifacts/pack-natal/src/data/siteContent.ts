@@ -231,10 +231,14 @@ export const COMPLETE_PLAN_BONUSES = [
 ];
 
 export const BASIC_PLAN_ITEMS = [
-  '50 Modelos de Lembrancinhas de Natal',
+  '100 Modelos de Lembrancinhas de Natal',
   'Arquivos em PDF',
   'Impressão ilimitada',
   'Acesso imediato após o pagamento',
+];
+
+export const BASIC_PLAN_BONUSES = [
+  'Bônus 1: 100 Tags Natalinas Exclusivas',
 ];
 
 export const CHECKOUT_URLS = {
