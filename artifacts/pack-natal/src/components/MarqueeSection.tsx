@@ -4,7 +4,11 @@ import { RowIcon } from './Icons';
 
 const BASE = import.meta.env.BASE_URL;
 
-export function MarqueeSection() {
+interface MarqueeSectionProps {
+  onOpenImage: (src: string, alt: string) => void;
+}
+
+export function MarqueeSection({ onOpenImage }: MarqueeSectionProps) {
   const trackRef = useRef<HTMLUListElement>(null);
 
   useEffect(() => {
@@ -81,6 +85,27 @@ export function MarqueeSection() {
                 </li>
               ))}
             </ul>
+            {group.previews && group.previews.length > 0 && (
+              <div className="bonus-previews" data-reveal="">
+                {group.previews.map((preview) => (
+                  <button
+                    type="button"
+                    className="bonus-preview"
+                    key={preview.src}
+                    onClick={() => onOpenImage(`${BASE}${preview.src}`, preview.alt)}
+                    aria-label={`Ampliar: ${preview.alt}`}
+                  >
+                    <img
+                      src={`${BASE}${preview.src}`}
+                      alt={preview.alt}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span className="bonus-preview__cap">{preview.label}</span>
+                  </button>
+                ))}
+              </div>
+            )}
           </Fragment>
         ))}
       </div>

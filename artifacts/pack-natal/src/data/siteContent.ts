@@ -44,10 +44,24 @@ export interface ReceiveItem {
   text: string;
 }
 
+export interface PreviewImage {
+  src: string;
+  alt: string;
+  label: string;
+}
+
 export interface ReceiveGroup {
   emoji: string;
   title: string;
   items: ReceiveItem[];
+  previews?: PreviewImage[];
+}
+
+export interface CategoryPreview {
+  title: string;
+  count: string;
+  src: string;
+  alt: string;
 }
 
 export interface MarqueeImage {
@@ -68,48 +82,87 @@ export interface FaqEntry {
 
 export const MARQUEE_IMAGES: MarqueeImage[] = [
   {
-    src: 'img/receber/veja-o-que-vai-receber-01.webp',
-    alt: 'Tags multiuso de Natal em 4 tamanhos: 5x9, 6,5x10, 5x8 e 7x10 cm, com bolas douradas, laços e árvore',
+    src: 'img/produto/01-capa-quadrada.webp',
+    alt: '400 Lembrancinhas de Natal para imprimir, recortar e presentear mais 5 bônus',
   },
   {
-    src: 'img/receber/veja-o-que-vai-receber-02.webp',
-    alt: 'Tags de Natal com Papai Noel, rena e boneco de neve e tags redondas com bico de papagaio e laço',
+    src: 'img/produto/03-caixinhas-montadas.webp',
+    alt: '50 caixinhas natalinas montadas em 10 formatos para imprimir e montar',
   },
   {
-    src: 'img/receber/veja-o-que-vai-receber-03.webp',
-    alt: 'Caixinha quadrada com Papai Noel e escrita Feliz Natal, amarrada com barbante',
+    src: 'img/produto/04-sacolinhas-e-cones.webp',
+    alt: 'Sacolinhas e cones natalinos prontos para imprimir e montar',
   },
   {
-    src: 'img/receber/veja-o-que-vai-receber-04.webp',
-    alt: 'Cartela para petisco de cachorro com filhote de gorro: Um pet mais feliz também tem Natal',
+    src: 'img/produto/05-tags.webp',
+    alt: 'Bônus 1: 100 Tags Natalinas prontas para imprimir',
   },
   {
-    src: 'img/receber/veja-o-que-vai-receber-05.webp',
-    alt: 'Duas tags na mão: rena com Feliz Natal e árvore enfeitada com Boas Festas',
+    src: 'img/produto/06-cartoes.webp',
+    alt: 'Bônus 2: 50 Cartões de Natal prontos para imprimir',
   },
   {
-    src: 'img/receber/veja-o-que-vai-receber-06.webp',
-    alt: 'Enfeite redondo com laço: Papai Noel de um lado e calendário de janeiro do outro',
+    src: 'img/produto/07-porta-bombons.webp',
+    alt: 'Bônus 3: 50 Porta-Bombons Natalinos prontos para imprimir',
   },
   {
-    src: 'img/receber/veja-o-que-vai-receber-07.webp',
-    alt: 'Plaquinha do presépio com os blocos Saúde, Paz, Amor e União',
+    src: 'img/produto/08-kit-infantil.webp',
+    alt: 'Bônus 4: Kit Natalino Infantil com 39 páginas de atividades e 2 páginas de respostas',
   },
   {
-    src: 'img/receber/veja-o-que-vai-receber-08.webp',
-    alt: 'Kit Natal Abençoado em azul e dourado: caixas, embalagem em pirâmide e rótulos de chocolate com o presépio',
+    src: 'img/produto/09-papelaria-premium.webp',
+    alt: 'Bônus 5: Kit de Papelaria Natalina Premium com 64 elementos',
+  },
+];
+
+export const CATEGORY_GALLERY: CategoryPreview[] = [
+  {
+    title: 'Caixinhas Natalinas',
+    count: '50 modelos',
+    src: 'img/produto/10-caixinhas-natalinas.webp',
+    alt: 'Todos os 50 modelos da categoria Caixinhas Natalinas',
   },
   {
-    src: 'img/receber/veja-o-que-vai-receber-09.webp',
-    alt: 'Envelopes de Feliz Natal com Papai Noel e xadrez, segurando bombom e sabonete',
+    title: 'Sacolinhas e Embalagens',
+    count: '50 modelos',
+    src: 'img/produto/11-sacolinhas-e-embalagens.webp',
+    alt: 'Todos os 50 modelos da categoria Sacolinhas e Embalagens',
   },
   {
-    src: 'img/receber/veja-o-que-vai-receber-10.webp',
-    alt: 'Embalagem para chocolate em barra com Papai Noel e tag Feliz Natal',
+    title: 'Tags e Etiquetas',
+    count: '50 modelos',
+    src: 'img/produto/12-tags-e-etiquetas.webp',
+    alt: 'Todos os 50 modelos da categoria Tags e Etiquetas',
   },
   {
-    src: 'img/receber/veja-o-que-vai-receber-11.webp',
-    alt: 'Embalagens de Natal: caixa de chocolate com Papai Noel, envelope Doce Natal, cubo Com carinho e cinto do Papai Noel',
+    title: 'Cartões e Agradecimentos',
+    count: '50 modelos',
+    src: 'img/produto/13-cartoes-e-agradecimentos.webp',
+    alt: 'Todos os 50 modelos da categoria Cartões e Agradecimentos',
+  },
+  {
+    title: 'Porta-Bombons e Porta-Chocolates',
+    count: '50 modelos',
+    src: 'img/produto/14-porta-bombons-e-porta-chocolates.webp',
+    alt: 'Todos os 50 modelos da categoria Porta-Bombons e Porta-Chocolates',
+  },
+  {
+    title: 'Mimos para Crianças',
+    count: '50 modelos',
+    src: 'img/produto/15-mimos-para-criancas.webp',
+    alt: 'Todos os 50 modelos da categoria Mimos para Crianças',
+  },
+  {
+    title: 'Biscoitos e Guloseimas',
+    count: '50 modelos',
+    src: 'img/produto/16-biscoitos-e-guloseimas.webp',
+    alt: 'Todos os 50 modelos da categoria Biscoitos e Guloseimas',
+  },
+  {
+    title: 'Amigos, Família e Colegas',
+    count: '50 modelos',
+    src: 'img/produto/17-amigos-familia-e-colegas.webp',
+    alt: 'Todos os 50 modelos da categoria Amigos, Família e Colegas',
   },
 ];
 
@@ -133,6 +186,18 @@ export const RECEIVE_GROUPS: ReceiveGroup[] = [
       { icon: 'tag', text: '100 modelos de tags natalinas' },
       { icon: 'download', text: 'Arquivos prontos para imprimir' },
     ],
+    previews: [
+      {
+        src: 'img/produto/05-tags.webp',
+        alt: 'Prévia do Bônus 1: 100 Tags Natalinas',
+        label: 'Prévia das tags',
+      },
+      {
+        src: 'img/produto/18-bonus-1-paginas.webp',
+        alt: 'Todas as páginas do Bônus 1: 100 Tags Natalinas',
+        label: 'Todas as páginas',
+      },
+    ],
   },
   {
     emoji: '🎁',
@@ -141,6 +206,18 @@ export const RECEIVE_GROUPS: ReceiveGroup[] = [
       { icon: 'envelope', text: '50 modelos de cartões de Natal' },
       { icon: 'download', text: 'Arquivos prontos para imprimir' },
     ],
+    previews: [
+      {
+        src: 'img/produto/06-cartoes.webp',
+        alt: 'Prévia do Bônus 2: 50 Cartões de Natal',
+        label: 'Prévia dos cartões',
+      },
+      {
+        src: 'img/produto/19-bonus-2-paginas.webp',
+        alt: 'Todas as páginas do Bônus 2: 50 Cartões de Natal',
+        label: 'Todas as páginas',
+      },
+    ],
   },
   {
     emoji: '🎁',
@@ -148,6 +225,18 @@ export const RECEIVE_GROUPS: ReceiveGroup[] = [
     items: [
       { icon: 'gift', text: '50 modelos de porta-bombons natalinos' },
       { icon: 'download', text: 'Arquivos prontos para imprimir' },
+    ],
+    previews: [
+      {
+        src: 'img/produto/07-porta-bombons.webp',
+        alt: 'Prévia do Bônus 3: 50 Porta-Bombons Natalinos',
+        label: 'Prévia dos porta-bombons',
+      },
+      {
+        src: 'img/produto/20-bonus-3-modelos.webp',
+        alt: 'Todos os 50 modelos do Bônus 3: Porta-Bombons Natalinos',
+        label: 'Todos os 50 modelos',
+      },
     ],
   },
   {
@@ -158,6 +247,18 @@ export const RECEIVE_GROUPS: ReceiveGroup[] = [
       { icon: 'file', text: '2 páginas de respostas' },
       { icon: 'printer', text: 'Arquivos prontos para imprimir' },
     ],
+    previews: [
+      {
+        src: 'img/produto/08-kit-infantil.webp',
+        alt: 'Prévia do Bônus 4: Kit Natalino Infantil',
+        label: 'Prévia do kit infantil',
+      },
+      {
+        src: 'img/produto/21-bonus-4-paginas.webp',
+        alt: 'Todas as páginas do Bônus 4: Kit Natalino Infantil',
+        label: 'Todas as páginas',
+      },
+    ],
   },
   {
     emoji: '🎁',
@@ -165,6 +266,18 @@ export const RECEIVE_GROUPS: ReceiveGroup[] = [
     items: [
       { icon: 'seal', text: '64 elementos de papelaria natalina' },
       { icon: 'download', text: 'Arquivos prontos para imprimir' },
+    ],
+    previews: [
+      {
+        src: 'img/produto/09-papelaria-premium.webp',
+        alt: 'Prévia do Bônus 5: Kit de Papelaria Natalina Premium',
+        label: 'Prévia da papelaria',
+      },
+      {
+        src: 'img/produto/22-bonus-5-paginas.webp',
+        alt: 'Todas as páginas do Bônus 5: Kit de Papelaria Natalina Premium',
+        label: 'Todas as páginas',
+      },
     ],
   },
 ];

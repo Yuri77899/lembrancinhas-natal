@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { FaqSection } from '@/components/FaqSection';
-import { ShieldCheckIcon } from '@/components/Icons';
+import { GallerySection } from '@/components/GallerySection';
+import { CrossIcon, ShieldCheckIcon } from '@/components/Icons';
 import { MarqueeSection } from '@/components/MarqueeSection';
 import { PlansSection } from '@/components/PlansSection';
 import { UpsellModal } from '@/components/UpsellModal';
@@ -16,8 +17,18 @@ function formatTodayOfferDate(): string {
 export default function App() {
   const [progress, setProgress] = useState(0);
   const [upsellOpen, setUpsellOpen] = useState(false);
+  const [lightbox, setLightbox] = useState<{ src: string; alt: string } | null>(null);
 
   const offerDate = useMemo(() => formatTodayOfferDate(), []);
+
+  useEffect(() => {
+    if (!lightbox) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setLightbox(null);
+    };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [lightbox]);
 
   useEffect(() => {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -102,13 +113,13 @@ export default function App() {
         <div className="wrap">
           <div className="mockup" id="mockup" data-reveal="">
             <img
-              className="mockup__img"
-              src={`${BASE}hero-natal-400.webp`}
+              className="mockup__img mockup__img--framed"
+              src={`${BASE}img/produto/02-capa-vertical.webp`}
               fetchPriority="high"
               decoding="async"
-              width={941}
-              height={1672}
-              alt="400 Modelos de Lembrancinhas de Natal prontas para imprimir: caixinhas de bombom de Papai Noel, rena, boneco de neve, árvore e presépio, cartões de Feliz Natal e embalagens natalinas. É só imprimir, recortar e montar"
+              width={1500}
+              height={1879}
+              alt="400 Lembrancinhas de Natal para imprimir, recortar e presentear mais 5 bônus"
             />
           </div>
 
@@ -128,7 +139,14 @@ export default function App() {
 
       <main>
         {/* O QUE VOCÊ VAI RECEBER */}
-        <MarqueeSection />
+        <MarqueeSection
+          onOpenImage={(src, alt) => setLightbox({ src, alt })}
+        />
+
+        {/* GALERIA DE MATERIAIS */}
+        <GallerySection
+          onOpenImage={(src, alt) => setLightbox({ src, alt })}
+        />
 
         {/* CONTRIBUIÇÃO */}
         <PlansSection onOpenUpsell={() => setUpsellOpen(true)} />
@@ -156,12 +174,21 @@ export default function App() {
         <section className="section" aria-labelledby="t-final">
           <div className="wrap">
             <div className="final" data-reveal="">
+              <img
+                className="final__img"
+                src={`${BASE}img/produto/01-capa-quadrada.webp`}
+                width={1600}
+                height={1600}
+                loading="lazy"
+                decoding="async"
+                alt="400 Lembrancinhas de Natal para imprimir, recortar e presentear mais 5 bônus"
+              />
               <h2 id="t-final">
                 🎄 400 Lembrancinhas de Natal Prontas para Imprimir
               </h2>
               <p>
-                Economize tempo, tenha dezenas de opções para escolher e prepare suas
-                lembrancinhas de Natal sem precisar criar nada do zero.
+                400 modelos divididos em 8 categorias com 50 modelos cada, mais os 5
+                bônus completos prontos para imprimir, recortar e presentear.
               </p>
               <button
                 className="btn btn--grad btn--lg js-cta"
@@ -180,6 +207,32 @@ export default function App() {
 
       {/* POPUP DE DESCONTO */}
       <UpsellModal open={upsellOpen} onClose={() => setUpsellOpen(false)} />
+
+      {/* LIGHTBOX DE PRÉVIA */}
+      {lightbox && (
+        <div
+          className="lightbox"
+          role="dialog"
+          aria-modal="true"
+          aria-label={lightbox.alt}
+          onClick={() => setLightbox(null)}
+        >
+          <button
+            type="button"
+            className="lightbox__close"
+            aria-label="Fechar prévia"
+            onClick={() => setLightbox(null)}
+          >
+            <CrossIcon />
+          </button>
+          <img
+            className="lightbox__img"
+            src={lightbox.src}
+            alt={lightbox.alt}
+            onClick={(e) => e.stopPropagation()}
+          />
+        </div>
+      )}
 
       {/* RODAPÉ */}
       <footer className="footer">
