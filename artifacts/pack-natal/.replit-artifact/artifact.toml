@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Kit 300 Lembrancinhas de Natal"
+description = "Clone completo da página de vendas do Kit com 300 Modelos de Lembrancinhas de Natal Prontas para Imprimir, pronto para personalizações."
+version = "1.0.0"
+id = "artifacts/pack-natal"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24027
+
+[services.development]
+run = "pnpm --filter @workspace/pack-natal run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/pack-natal", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/pack-natal/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24027"
+BASE_PATH = "/"
