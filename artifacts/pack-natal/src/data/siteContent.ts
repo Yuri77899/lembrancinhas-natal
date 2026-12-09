@@ -314,7 +314,7 @@ export const BASIC_PLAN_BONUSES = [
 export const CHECKOUT_URLS = {
   basic: 'https://app.zuptos.com.br/checkout/08aded98c29c41e5',
   complete: 'https://app.zuptos.com.br/checkout/51b43e604929046c',
-  upsellDiscount: 'https://app.zuptos.com.br/checkout/58622157eab0c0f5',
+  upsellDiscount: 'https://app.zuptos.com.br/checkout/0e03622053f2a193',
 };
 
 export const FAQ_ITEMS: FaqEntry[] = [
