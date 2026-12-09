@@ -312,9 +312,9 @@ export const BASIC_PLAN_BONUSES = [
 ];
 
 export const CHECKOUT_URLS = {
-  basic: 'https://pay.cakto.com.br/3epm9fu_1431011',
-  complete: 'https://pay.cakto.com.br/e38g95j',
-  upsellDiscount: 'https://pay.cakto.com.br/w7jd9pq',
+  basic: 'https://app.zuptos.com.br/checkout/08aded98c29c41e5',
+  complete: 'https://app.zuptos.com.br/checkout/51b43e604929046c',
+  upsellDiscount: 'https://app.zuptos.com.br/checkout/58622157eab0c0f5',
 };
 
 export const FAQ_ITEMS: FaqEntry[] = [
