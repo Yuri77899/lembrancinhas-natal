@@ -49,6 +49,7 @@ export function MarqueeSection({ onOpenImage }: MarqueeSectionProps) {
                   width={700}
                   height={700}
                   alt={item.alt}
+                  loading="lazy"
                   decoding="async"
                   draggable={false}
                 />
@@ -61,6 +62,7 @@ export function MarqueeSection({ onOpenImage }: MarqueeSectionProps) {
                   width={700}
                   height={700}
                   alt=""
+                  loading="lazy"
                   decoding="async"
                   draggable={false}
                 />
